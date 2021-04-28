@@ -5,7 +5,7 @@ JNSQ-KSRGAP provides patch support for three additional mods.
 ![](https://i.imgur.com/iwapfJZ.png)
 
 Every runway has a Kramax flight plan for both directions of the runway.
-All flight plans by default are configured with a 3 degree glide slope. This handles the majority of runways cases. However there are occasions when large pieces of terrain get in the way making the 3 degree slope not only impractical, but often deadly. To that end, flight plans taht required a steeper slope to allow for a safe landing have the glide slope appended at the end of their plans name. 
+All flight plans by default are configured with a 3 degree glide slope. This handles the majority of runways case. However there are occasions when large pieces of terrain get in the way making the 3 degree slope not only impractical, but often deadly. To that end, flight plans that required a steeper slope to allow for a safe landing have the glide slope appended at the end of their plans name. 
 
 Example:
 
