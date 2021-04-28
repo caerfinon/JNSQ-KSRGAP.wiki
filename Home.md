@@ -11,7 +11,7 @@ This mod in not a replacement for any other GAP style mod. This mode will not;
 * provide early flight development missions
 * provide rescue missions
 
-What JNSQ will provide are Airline missions for a JNSQ version of Trans Kerbin Airlines which will include; 
+What JNSQ-KSRGAP will provide are Airline missions for a JNSQ version of Trans Kerbin Airlines which will include; 
 * Initial KAA certification of the Airline
 * Flights to establish landing rights at various airfields
 * Passenger transport to single destinations
