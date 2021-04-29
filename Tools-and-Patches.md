@@ -17,7 +17,28 @@ Example:
 
 ![](https://i.imgur.com/nqQvIen.png)
 
-As with Kramax, every runway approach has a corresponding profile in NavUtilities. Default values for all markers has also been set.   
+As with Kramax, every runway approach has a corresponding profile in NavUtilities. Default values for all markers has also been set.
+The shortID identifier for each runway is a combination of its KATA code and its runway number 
+
+The shortID for KSC ILS 09 would be JAA09  
+
+### Kerbin Air Transport Association (KATA) Airport Codes
+* JAA - Kerbin Space Center
+* JAB - AirBase Boneyard
+* JAC - AirBase N32A
+* JAD - AirBase N46A
+* JAE - AirBase N76A
+* JAF - AirBase S00A
+* JAG - AirBase S05A
+* JAH - AirBase S24A
+* JAI - AirBase S28A
+* JAJ - AirBase S37A
+* JAK - AirBase S72A
+* JAL - C. Yeager Airport
+* JAM - CMcAuliffe Airport
+* JAN - Darude Airport
+* JAO - Island Airfield 
+* JAP - Welcome Airport   
 
 ## Strategia
 
