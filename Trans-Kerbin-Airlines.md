@@ -41,7 +41,7 @@ All missions originate at the KSC and return there. If your plane does not have 
 
 The Airport Maps located in GameData/ContractPack/JNSQ-KSRGAP/Assets/Maps directory can help plotting out your course
 
-![](https://i.imgur.com/llFDACv.png)
+![](https://i.imgur.com/YrXZTBk.png)
 
 
  
