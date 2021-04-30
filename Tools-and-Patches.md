@@ -38,7 +38,10 @@ The shortID for KSC ILS 09 would be JAA09
 * JAM - CMcAuliffe Airport
 * JAN - Darude Airport
 * JAO - Island Airfield 
-* JAP - Welcome Airport   
+* JAP - Welcome Island Airport
+* JAQ - Smusgrave Airport
+* JAR - VTereshkova Airport
+* JAS - YGagarin Airport
 
 ## Strategia
 
