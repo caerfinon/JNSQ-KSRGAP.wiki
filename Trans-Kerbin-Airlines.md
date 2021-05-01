@@ -7,15 +7,15 @@ Trans Kerbin Airlines will be the agent offering all missions.
 
 Trans Kerbin Airlines offers three contract groups for the flights
 
-    Trans Kerbin Airlines Inspections - handles KAA certification and one time base Landing Rights missions 
-    Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers and all VIK Charter flights
+    Trans Kerbin Airlines Inspections - handles KAA certification and one time base landing rights missions 
+    Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers and all VIK charter flights
     Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
-    Trans Kerbin Airlines Cargo - handles all Cargo retrieval flight missions
+    Trans Kerbin Airlines Cargo - handles all cargo retrieval flight missions
 
-Base opening missions start with the closest airfield to the KSC and as each one is completed, the next closest airfield is available for the next Landing Rights mission. This contuinues until all airfields have been flown to successfully. 
+Base opening missions start with the closest airfield to the KSC and as each one is completed, the next closest airfield is available for the next Landing Rights mission. This continues until all airfields have been flown to successfully. 
 
 Passenger missions can begin as soon as landing rights to each airfield have been obtained.
-Multi-site missions can only begin when both locations have had successful Landing Rights missions. 
+Multi-site missions can only begin when both locations have had successful landing rights missions. 
 
 Cargo missions begin after all landing rights missions have been completed. Then Gus Kerman, head of Space Program Operations at KSC, will from time to time ask that surplus parts cargo be retrieved and sent to AirBase Boneyard for storage.    
 
