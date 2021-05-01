@@ -17,7 +17,7 @@ What JNSQ-KSRGAP will provide are Airline missions for a JNSQ version of Trans K
 * Passenger transport to single destinations
 * Passenger transport to multiple destinations
 * Cargo retrieval and storage flights
-* Very Important Kerbal (VIK) Charter flights
+
 
 
 
