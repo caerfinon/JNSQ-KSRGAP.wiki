@@ -7,8 +7,8 @@ Trans Kerbin Airlines will be the agent offering all missions.
 
 Trans Kerbin Airlines offers three contract groups for the flights
 
-    Trans Kerbin Airlines Inspections - handles KAA certification and one time base landing rights missions 
-    Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers and all VIK charter flights
+    Trans Kerbin Airlines Inspections - handles KAA certification and one time base landing rights missions
+    Trans Kerbin Airlines - handles all flights with 4-8, or 8-12 passengers
     Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
     Trans Kerbin Airlines Cargo - handles all cargo retrieval flight missions
 
