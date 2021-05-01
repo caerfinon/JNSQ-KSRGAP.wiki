@@ -17,6 +17,8 @@ Base opening missions start with the closest airfield to the KSC and as each one
 Passenger missions can begin as soon as landing rights to each airfield have been obtained.
 Multi-site missions can only begin when both locations have had successful Landing Rights missions. 
 
+Cargo missions begin after all landing rights missions have been completed. Then Gus Kerman, head of Space Program Operations at KSC, will from time to time ask that surplus parts cargo be retrieved and sent to AirBase Boneyard for storage.    
+
 ### AirBase Boneyard
 AirBase Boneyard is a special case. It can have small passenger missions (4-8 passengers), and Cargo missions only. Larger passenger missions are never sent to Boneyard.    
 
