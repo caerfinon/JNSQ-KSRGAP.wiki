@@ -12,12 +12,12 @@ Trans Kerbin Airlines offers three contract groups for the flights
     Trans Kerbin Airlines Prime - handles the flights with 12-80 passengers
     Trans Kerbin Airlines Cargo - handles all cargo retrieval flight missions
 
-Base opening missions start with the closest airfield to the KSC and as each one is completed, the next closest airfield is available for the next Landing Rights mission. This continues until all airfields have been flown to successfully. 
+Base landing rights missions start with the closest airfield to the KSC and as each one is completed, the next closest airfield is available for the next mission. This continues until all airfields have been flown to successfully. 
 
 Passenger missions can begin as soon as landing rights to each airfield have been obtained.
-Multi-site missions can only begin when both locations have had successful landing rights missions. 
+Multi-site missions can only begin when both the main site and the regional connection site locations have had successful landing rights missions. 
 
-Cargo missions begin after all landing rights missions have been completed. Then Gus Kerman, head of Space Program Operations at KSC, will from time to time ask that surplus parts cargo be retrieved and sent to AirBase Boneyard for storage.    
+Cargo missions begin after five successful landing rights missions have been completed. Then Gus Kerman, head of Space Program Operations at KSC, will from time to time ask that surplus parts cargo be retrieved and sent to AirBase Boneyard for storage.    
 
 ### AirBase Boneyard
 AirBase Boneyard is a special case. It can have small passenger missions (4-8 passengers), and Cargo missions only. Larger passenger missions are never sent to Boneyard.    
