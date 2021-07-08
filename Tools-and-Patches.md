@@ -42,6 +42,7 @@ The shortID for KSC ILS 09 would be JAA09
 * JAQ - Smusgrave Airport
 * JAR - VTereshkova Airport
 * JAS - YGagarin Airport
+* JAT - TSC Airport
 
 ## Strategia
 
